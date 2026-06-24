@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Custom styles for the Community Water System */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Obsidian Matte to Deep Current gradient overlay */
+    background: linear-gradient(to bottom right, rgba(18, 18, 18, 0.5), rgba(0, 59, 92, 0.4)), url('https://images.unsplash.com/photo-1527066579998-dbbae57f45ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+    background-size: 150% 150%;
+    animation: gentleWaterMove 15s ease-in-out infinite alternate;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #f5f5f5; /* Frosted White */
+}
+
+/* Subtle blur overlay for the global background */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    z-index: -1;
+}
+
+/* Custom Text Selection Highlight */
+::selection {
+    background-color: #ffffff; /* Crisp White */
+    color: #121212; /* Obsidian Matte */
+}
+
+::-moz-selection {
+    background-color: #ffffff;
+    color: #121212;
+}
+
+@keyframes gentleWaterMove {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+/* Navbar Styling - Deep Current */
+.navbar {
+    background: rgba(0, 59, 92, 0.3) !important;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Modern Card Styling with Glassmorphism */
+.card {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    background: rgba(255, 255, 255, 0.05); /* Liquid glass */
+    backdrop-filter: blur(25px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: #f5f5f5;
+}
+
+.card.shadow-sm:hover, .card.shadow-lg:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4) !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Admin Dashboard Statistics Cards */
+.card.text-bg-primary {
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.8) 0%, rgba(52, 152, 219, 0.8) 100%) !important;
+}
+
+.card.text-bg-warning {
+    background: linear-gradient(135deg, rgba(242, 153, 74, 0.8) 0%, rgba(242, 201, 76, 0.8) 100%) !important;
+    color: #fff !important;
+}
+
+.card.text-bg-danger {
+    background: linear-gradient(135deg, rgba(203, 45, 62, 0.8) 0%, rgba(239, 71, 58, 0.8) 100%) !important;
+    color: #fff !important;
+}
+
+.card.text-bg-success {
+    background: linear-gradient(135deg, rgba(17, 153, 142, 0.8) 0%, rgba(56, 239, 125, 0.8) 100%) !important;
+    color: #fff !important;
+}
+
+/* Button Refinements */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-primary {
+    background-color: #00d2ff; /* Arctic Flow */
+    border-color: #00d2ff;
+    color: #121212;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #00a8cc; /* Darker Arctic Flow */
+    border-color: #00a8cc;
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.6);
+    color: #121212;
+}
+
+/* Beautiful Clean Tables */
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: #f5f5f5;
+    margin-bottom: 0;
+}
+
+.table-light {
+    --bs-table-bg: transparent;
+    --bs-table-color: #f5f5f5;
+}
+
+.table-dark {
+    --bs-table-bg: rgba(18, 18, 18, 0.2); /* Highly transparent Obsidian */
+    --bs-table-color: #f5f5f5;
+}
+
+.table-dark th {
+    border-bottom: none;
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 1rem;
+}
+
+.table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Glowing Table Row Hover Effect */
+.table-hover tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.table-hover tbody tr:hover td {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Modal Popups */
+.modal-content {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.6);
+    background: rgba(18, 18, 18, 0.4); /* Transparent glass */
+    backdrop-filter: blur(25px);
+    color: #f5f5f5;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: rgba(0, 59, 92, 0.4); /* Transparent Deep Current */
+    color: #f5f5f5;
+    border-bottom: none;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+    opacity: 0.8;
+}
+
+/* Inputs & Form Controls */
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #f5f5f5;
+}
+
+/* Fix for Dropdown Options (White on White issue) */
+.form-select option {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+.form-control::placeholder {
+    color: rgba(245, 245, 245, 0.6);
+    opacity: 1;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #00d2ff; /* Arctic Flow */
+    box-shadow: 0 0 0 0.25rem rgba(0, 210, 255, 0.25);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #f5f5f5;
+}
+
+/* Dark Theme Overrides for Bootstrap Utilities */
+.bg-white { background-color: transparent !important; }
+.text-dark { color: #f5f5f5 !important; }
+.text-muted { color: rgba(245, 245, 245, 0.7) !important; }
+.text-primary { color: #00d2ff !important; }

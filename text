@@ -1,0 +1,30 @@
+Community Water Supply/
+│
+├── assets/                     # Contains all static frontend files
+│   ├── css/
+│   │   └── style.css           # Custom CSS (to override or supplement Bootstrap)
+│   ├── js/
+│   │   └── app.js              # Custom JavaScript (e.g., specific form validations)
+│   └── images/                 # Logos, icons, and background images
+│
+├── database/
+│   └── water_system.sql        # The SQL export file for submission (Requirement 5)
+│
+├── includes/                   # Reusable PHP components (Partials)
+│   ├── db.php                  # Database connection configuration (PDO)
+│   ├── header.php              # Opening HTML, <head>, Bootstrap CSS CDN, and Navbar
+│   └── footer.php              # Closing HTML tags and Bootstrap JS CDN
+│
+├── uploads/                    # Stores user-uploaded images (e.g., for maintenance reports)
+│
+├── index.php                   # Default landing page (can redirect to login or show public info)
+├── login.php                   # Authentication handling and login form
+├── register.php                # New user registration (hashes passwords)
+├── logout.php                  # Destroys the PHP session and redirects to login
+├── settings.php                # User settings page (e.g., change password)
+│
+├── user_dashboard.php          # Main hub for standard users
+├── report_shortage.php         # Module 1: Form for users to report water shortages
+├── report_maintenance.php      # Module 2: Form for users to report maintenance issues
+│
+└── admin_dashboard.php         # Main hub for admins (Module 3: Manage Tanker Schedules, etc.)
